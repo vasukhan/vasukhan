@@ -27,9 +27,7 @@ I am interested in radio astronomy, scientific instruments, numerical methods, a
 </picture>
 </h3>
 
-<img src="assets/project-radio-sources.svg" alt="" align="left" width="124">
-
-**Radio source measurement**<br>
+<img src="assets/project-radio-sources.svg" alt="" align="left" width="104">**Radio source measurement**<br>
 Matching radio catalogues, fitting spectra, and estimating how bright a source is with its uncertainty.<br>
 September 2026 to present
 
@@ -37,9 +35,7 @@ September 2026 to present
 
 <br clear="left">
 
-<img src="assets/project-light-propagation.svg" alt="" align="left" width="124">
-
-**Light propagation**<br>
+<img src="assets/project-light-propagation.svg" alt="" align="left" width="104">**Light propagation**<br>
 Beam propagation and ODE solvers in Python, checked against cases with known answers.<br>
 June to August 2026
 
@@ -47,9 +43,7 @@ June to August 2026
 
 <br clear="left">
 
-<img src="assets/project-telescope-cryostat.svg" alt="" align="left" width="124">
-
-**Telescope cryostat components**<br>
+<img src="assets/project-telescope-cryostat.svg" alt="" align="left" width="104">**Telescope cryostat components**<br>
 Mechanical design in SolidWorks for the cold hardware of a radio telescope.<br>
 January to May 2026
 
@@ -64,9 +58,7 @@ January to May 2026
 </picture>
 </h3>
 
-<img src="assets/project-radphot.svg" alt="" align="left" width="124">
-
-**Radphot**<br>
+<img src="assets/project-radphot.svg" alt="" align="left" width="104">**Radphot**<br>
 A Python package for photometry on radio maps, starting from a FITS file.
 
 <!-- To link a repository, change the title to **[Radphot](https://github.com/vasukhan/REPO-NAME)** -->

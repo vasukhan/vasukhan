@@ -139,9 +139,9 @@ def header(phone):
     save("header-phone.svg" if phone else "header.svg", w, h, body, f"{NAME}. {LINE}")
 
 def picture(name, pattern):
-    # the empty strips on the right and below set the spacing on GitHub
+    # the empty strip below keeps projects apart; GitHub adds the gap on the right
     s = 132
-    save(f"project-{name}.svg", s + 26, s + 26,
+    save(f"project-{name}.svg", s, s + 26,
          f'<rect width="{s}" height="{s}" fill="{RED}"/><clipPath id="c"><circle r="54"/></clipPath>'
          f'<g transform="translate({s / 2} {s / 2})"><g clip-path="url(#c)" fill="none" stroke="{CREAM}" stroke-width="2.1">{pattern}<circle r="52.95"/></g></g>',
          "")
