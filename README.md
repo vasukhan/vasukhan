@@ -53,13 +53,13 @@ I work where physics meets software: fitting radio sources in noisy sky maps and
 </picture>
 </h3>
 
-<!-- To link a repository, change a title to **[Exoplanet finder.](https://github.com/vasukhan/REPO-NAME)** -->
+<!-- Each title links to the project website. For a new one, write **[Title](https://vasukhan.github.io/REPO-NAME/).** -->
 
-- **Mars rover terrain segmentation.** A neural network that labels each pixel of a Curiosity rover photo as soil, bedrock, sand or big rock. It gets 96.9% of pixels right on expert-labeled photos, on par with NASA JPL's 2021 model (96.7%).
+- **[Mars rover terrain segmentation](https://vasukhan.github.io/mars-rover-segmentation/).** A neural network that labels each pixel of a Curiosity rover photo as soil, bedrock, sand or big rock. It gets 96.9% of pixels right on expert-labeled photos, on par with NASA JPL's 2021 model (96.7%).
 
-- **Exoplanet finder.** Searches Kepler data for the dip a planet makes when it crosses its star, then uses an explainable classifier to separate planets from look-alikes. Without being given any timings, it recovered 35 of 54 known planets on 96 test stars, up from 19 with the original search.
+- **[Exoplanet finder](https://vasukhan.github.io/exoplanet-finder/).** Searches Kepler data for the dip a planet makes when it crosses its star, then uses an explainable classifier to separate planets from look-alikes. Without being given any timings, it recovered 35 of 54 known planets on 96 test stars, up from 19 with the original search.
 
-- **Household memory system.** A memory design for a smart-home assistant shared by several residents. It handles uncertainty about who is speaking and weighs conflicting preferences before it acts. The full technical paper is written, and building it is next.
+- **[Household memory system](https://vasukhan.github.io/household-memory-system/website/).** A memory design for a smart-home assistant shared by several residents. It handles uncertainty about who is speaking and weighs conflicting preferences before it acts. The full technical paper is written, and building it is next.
 
 <h3>
 <picture>
