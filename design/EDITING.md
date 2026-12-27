@@ -1,22 +1,19 @@
 # Editing this profile
 
-**Change words.** Everything except the header and the section headings is plain text in `README.md`.
+**Change words.** Everything except the header and the section titles is plain text in `README.md`.
 
-**Link a project.** Change its title to `**[Title](https://github.com/vasukhan/repo-name)**`.
+**Link a project.** Change its title to `**[Title.](https://github.com/vasukhan/repo-name)**`.
 
-**Add a project.** In `README.md`, copy one project block, from `<img>` to `<br clear="left">`. Three unused pictures are ready in `assets/`:
+**Add a project.** Copy one bullet in `README.md` and change the text.
 
-- `project-spare-soft-robot.svg`
-- `project-spare-learning.svg`
-- `project-spare-signal.svg`
-
-**Change the header, headings, colors or pictures.** Edit the settings at the top of `design/draw.py`, then run:
+**Change a title, its flower or the header.** Edit the settings at the top of `design/build.py`, then run:
 
 ```
-pip install fonttools uharfbuzz
-python design/draw.py
+pip install playwright pillow
+playwright install chromium
+python design/build.py
 ```
 
-A new section heading goes in the `HEADINGS` list. Then copy a heading block in `README.md` and change its file names and alt text.
+The flowers are in `design/flowers/`. For a new section, add a line to `TITLES`, run the script, then copy a title block in `README.md` and change its file names and alt text.
 
-The typeface is Familjen Grotesk, under the Open Font License in `design/OFL.txt`.
+The typeface is Libre Caslon, under the Open Font License in `design/OFL.txt`.

@@ -1,85 +1,79 @@
 <p>
 <picture>
-  <source media="(max-width: 767px)" srcset="assets/header-phone.svg">
-  <img src="assets/header.svg" alt="Vasu Khan. Physics, University of Miami. Two sets of rings overlap and make an interference pattern." width="100%">
+  <source media="(max-width: 767px)" srcset="assets/header-phone.jpg">
+  <img src="assets/header.jpg" alt="Vasu Khan. Physics, University of Miami. The name sits over a dark oil painting of flowers and fruit." width="100%">
 </picture>
 </p>
 
-I study physics at the University of Miami, with minors in computer science, computational astrophysics and mathematics.
+I am a physics honors student at the University of Miami with minors in mathematics, computer science and computational astrophysics.
 
-My research is in astrophysics. I have designed cryostat components for a radio telescope, and I now measure radio sources in sky maps. I am working toward a career in applied physics and technology, mainly AI, robotics and soft robotics.
+I work where physics meets software: fitting radio sources in noisy sky maps and training models on NASA data, having previously designed hardware for a radio telescope. I am moving toward machine learning and robotics.
 
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-background-dark.svg">
-  <img src="assets/heading-background-light.svg" alt="Background">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-background-dark.png">
+  <img src="assets/title-background-light.png" alt="Background" width="390">
 </picture>
 </h3>
 
-BS Physics, University of Miami, class of 2029. Honors student, Isaac Bashevis Singer Scholar and Foote Fellow.
+- BS Physics, class of 2029. GPA 3.90, President's Honor Roll and Dean's List.
 
-I am interested in radio astronomy, scientific instruments, numerical methods, and measurements that come with an honest uncertainty.
+- Isaac Bashevis Singer Scholar, Foote Fellows honors student, and mentor to incoming honors students.
+
+- Cornell University Machine Learning Foundations (in progress).
+
+- Python (NumPy, SciPy, Astropy, PyTorch), Java, SQL, SolidWorks, AutoCAD and Git.
 
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-university-research-dark.svg">
-  <img src="assets/heading-university-research-light.svg" alt="University research">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-university-research-dark.png">
+  <img src="assets/title-university-research-light.png" alt="University research" width="390">
 </picture>
 </h3>
 
-<img src="assets/project-radio-sources.svg" alt="" align="left" width="104">**Radio source measurement**<br>
-Matching radio catalogues, fitting spectra, and estimating how bright a source is with its uncertainty.<br>
-September 2026 to present
+- **Radio source measurement.** Match sources across a nearly two-million-source catalogue and other surveys, then fit power laws to estimate their brightness at 30 GHz. Fit noise-weighted 2D Gaussian models to sources in sky maps and carry the error through to each result.
 
-<!-- To link a repository, change the title to **[Radio source measurement](https://github.com/vasukhan/REPO-NAME)** -->
+- **Light propagation.** Simulated light in optical waveguides with split-step Fourier and finite difference solvers. Wrote four ODE solvers from first principles and tested them against exact solutions and conservation of power.
 
-<br clear="left">
-
-<img src="assets/project-light-propagation.svg" alt="" align="left" width="104">**Light propagation**<br>
-Beam propagation and ODE solvers in Python, checked against cases with known answers.<br>
-June to August 2026
-
-<!-- To link a repository, change the title to **[Light propagation](https://github.com/vasukhan/REPO-NAME)** -->
-
-<br clear="left">
-
-<img src="assets/project-telescope-cryostat.svg" alt="" align="left" width="104">**Telescope cryostat components**<br>
-Mechanical design in SolidWorks for the cold hardware of a radio telescope.<br>
-January to May 2026
-
-<!-- To link a repository, change the title to **[Telescope cryostat components](https://github.com/vasukhan/REPO-NAME)** -->
-
-<br clear="left">
+- **Telescope cryostat.** Designed multiple cold plates in SolidWorks, produced the engineering drawings and helped fabricate the assembly.
 
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-independent-software-dark.svg">
-  <img src="assets/heading-independent-software-light.svg" alt="Independent software">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-independent-software-dark.png">
+  <img src="assets/title-independent-software-light.png" alt="Independent software" width="390">
 </picture>
 </h3>
 
-<img src="assets/project-radphot.svg" alt="" align="left" width="104">**Radphot**<br>
-A Python package for photometry on radio maps, starting from a FITS file.
-
-<!-- To link a repository, change the title to **[Radphot](https://github.com/vasukhan/REPO-NAME)** -->
-
-<br clear="left">
-
-<!-- To add a project, copy one block above, from <img> to <br clear="left">, and change the picture, title and text. -->
+- **radphot.** A Python package that takes a radio map of the sky, finds the known sources in it, and measures how bright each one is with an uncertainty. It also checks whether the map's brightness scale can be trusted. Not yet released.
 
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-where-this-is-going-dark.svg">
-  <img src="assets/heading-where-this-is-going-light.svg" alt="Where this is going">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.png">
+  <img src="assets/title-projects-light.png" alt="Projects" width="390">
 </picture>
 </h3>
 
-I want to take what I do with sky maps, careful measurement with a stated uncertainty, into AI, robotics and soft robotics.
+<!-- To link a repository, change a title to **[Exoplanet finder.](https://github.com/vasukhan/REPO-NAME)** -->
+
+- **Mars rover terrain segmentation.** A neural network that labels each pixel of a Curiosity rover photo as soil, bedrock, sand or big rock. It gets 96.9% of pixels right on expert-labeled photos, on par with NASA JPL's 2021 model (96.7%).
+
+- **Exoplanet finder.** Searches Kepler data for the dip a planet makes when it crosses its star, then uses an explainable classifier to separate planets from look-alikes. Without being given any timings, it recovered 35 of 54 known planets on 96 test stars, up from 19 with the original search.
+
+- **Household memory system.** A memory design for a smart-home assistant shared by several residents. It handles uncertainty about who is speaking and weighs conflicting preferences before it acts. The full technical paper is written, and building it is next.
 
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-contact-dark.svg">
-  <img src="assets/heading-contact-light.svg" alt="Contact">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-where-this-is-going-dark.png">
+  <img src="assets/title-where-this-is-going-light.png" alt="Where this is going" width="390">
+</picture>
+</h3>
+
+I fell in love with physics because it allows me to see the connections between everything around me. I am hoping to pursue a career at the intersection of physics and technology. Specifically, I want to use physics in machine learning and robotics to have a real impact on people's lives.
+
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-contact-dark.png">
+  <img src="assets/title-contact-light.png" alt="Contact" width="390">
 </picture>
 </h3>
 
