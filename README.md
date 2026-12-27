@@ -55,7 +55,7 @@ I work where physics meets software: fitting radio sources in noisy sky maps and
 
 <!-- Each title links to the project website. For a new one, write **[Title](https://vasukhan.github.io/REPO-NAME/).** -->
 
-- **[Mars rover terrain segmentation](https://vasukhan.github.io/mars-rover-segmentation/).** A neural network that labels each pixel of a Curiosity rover photo as soil, bedrock, sand or big rock. It gets 96.9% of pixels right on expert-labeled photos, on par with NASA JPL's 2021 model (96.7%).
+- **[Mars rover terrain segmentation](https://vasukhan.github.io/mars-rover-segmentation/).** A neural network that labels each pixel of a Curiosity rover photo as soil, bedrock, sand or big rock. It gets 98.0% of pixels right on expert-labeled photos. In a separate test set up to compare with NASA JPL's 2021 model, it scored 96.9% to their 96.7%.
 
 - **[Exoplanet finder](https://vasukhan.github.io/exoplanet-finder/).** Searches Kepler data for the dip a planet makes when it crosses its star, then uses an explainable classifier to separate planets from look-alikes. Without being given any timings, it recovered 35 of 54 known planets on 96 test stars, up from 19 with the original search.
 
